@@ -1,0 +1,15 @@
+# Node
+node_modules
+npm-debug.log*
+package-lock.json
+
+# Build
+dist
+coverage
+
+# Env (¡nunca subas tus claves!)
+.env
+
+# IDE
+.vscode
+.DS_Store
